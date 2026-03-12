@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NBC Bakery in Nangloi - Fresh cakes, soft bread, and custom cakes ready in 40 minutes. Order now!">
+<title>NBC Bakery | Fresh Cakes in Nangloi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<!-- FontAwesome for Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+
+:root {
+    --primary-color: #3A1F1A;
+    --accent-color: #D4AF37;
+    --bg-color: #FFF5E9;
+    --text-color: #333;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header & Nav */
+header {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* Mobile Menu Toggle */
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1578985545062-69928b1d9587') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.btn {
+    background: var(--accent-color);
+    padding: 15px 35px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s, background 0.3s;
+    display: inline-block;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background: #bfa030;
+}
+
+/* Sections */
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    display: block;
+    width: 50%;
+    height: 3px;
+    background: var(--accent-color);
+    margin: 10px auto 0;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+    border-bottom: 4px solid var(--accent-color);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* Reviews */
+.review {
+    background: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 600px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    font-style: italic;
+}
+
+.stars {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+/* Contact & Footer */
+.contact-info {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.call-btn {
+    display: inline-block;
+    background: #F45B7A;
+    padding: 15px 30px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.call-btn:hover {
+    background: #d64563;
+}
+
+footer {
+    background: var(--primary-color);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Floating Buttons */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #25D366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: transform 0.3s;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--primary-color);
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 15px 0;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NBC Bakery</div>
+    <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </div>
+    <nav>
+        <ul id="nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>The Most Loved Cakes in Nangloi</h1>
+    <p>Fresh Cream • Soft Bread • Custom Cakes in 40 Minutes</p>
+    <a class="btn" href="tel:9300160032"><i class="fas fa-phone-alt"></i> Call to Order</a>
+</section>
+
+<section id="features" class="section">
+    <h2>Why Customers Love Us</h2>
+    <div class="cards">
+        <div class="card">
+            <i class="fas fa-bread-slice" style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px;"></i>
+            <h3>Fresh & Delicious</h3>
+            <p>Creamy, soft and delicious cakes made fresh daily using premium ingredients.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-clock" style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px;"></i>
+            <h3>Super Fast Service</h3>
+            <p>Need a cake urgently? Our customised cakes are ready in just 40 minutes.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-birthday-cake" style="font-size: 40px; color: var(--accent-color); margin-bottom: 15px;"></i>
+            <h3>Perfect for Celebrations</h3>
+            <p>Make birthdays and special moments unforgettable with our beautiful designs.</p>
+        </div>
+    </div>
+</section>
+
+<section id="reviews" class="section">
+    <h2>Customer Reviews</h2>
+    
+    <div class="review">
+        <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+        <p>"Creamy, yummy and delicious cakes. Best bakery in Nangloi. Highly recommended!"</p>
+        <small>- Happy Customer</small>
+    </div>
+
+    <div class="review">
+        <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+        <p>"Customised cake was ready in 40 minutes. Amazing service and taste."</p>
+        <small>- Rahul S.</small>
+    </div>
+
+    <div class="review">
+        <div class="stars">⭐ ⭐ ⭐ ⭐ ⭐</div>
+        <p>"Beautiful cake design. All guests loved it at my daughter's birthday."</p>
+        <small>- Priya K.</small>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact NBC Bakery</h2>
+    <div class="contact-info">
+        <p><i class="fas fa-map-marker-alt"></i> Nangloi, Delhi</p>
+        <p><i class="fas fa-phone"></i> 9300160032</p>
+    </div>
+    <a class="call-btn" href="tel:9300160032">Call Now</a>
+</section>
+
+<footer>
+    <p>© NBC Bakery – Making celebrations sweeter every day</p>
+    <p style="font-size: 0.9rem; opacity: 0.8;">Order on WhatsApp: 9300160032</p>
+</footer>
+
+<a class="whatsapp-btn" href="https://wa.me/919300160032" target="_blank">
+    <i class="fab fa-whatsapp"></i> Order on WhatsApp
+</a>
+
+<script>
+    function toggleMenu() {
+        var nav = document.getElementById("nav-list");
+        nav.classList.toggle("active");
+    }
+</script>
+
+</body>
+</html>
